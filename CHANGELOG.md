@@ -1,5 +1,6 @@
 # Changelog
 
 ## [2026-08-07]
+- Added rifle-range-3d: native Python 3D shooting range built on Ursina/Panda3D. True first-person 3D bullet simulation (ballistics3d.py) -- models the real physical reason rifles need zeroing (scope sits above bore, bore angled slightly up so trajectory crosses sight line at zero distance), rather than the 2D game's flat-screen mrad approximation. Includes wind drift, per-frame gravity-drop simulation, mouse-look aiming, and a zero-select screen. Physics core (ballistics3d.py) is fully unit-tested independent of rendering (9 tests: boresight angle, trajectory crossing, wind symmetry, hit/miss with and without holdover). Full app integration tested under Xvfb: zero-select flow, reload cycle, round-end cleanup, target lifecycle all verified.
 - Added Range Mode to rifle-shooting-gallery: bullet drop, wind drift, and rifle zeroing. Targets spawn at real distances (50-400m); uses first-focal-plane mrad ballistics so BDC reticle holdover marks stay accurate at any range. Player selects zero before each round; wind gusts periodically. Tested headless: full round loop, scoring pipeline (aim -> holdover -> impact -> hit), and zero-selection UI all pass.
 - Initial repository setup (README, .gitignore, CHANGELOG)
