@@ -1,0 +1,10 @@
+*.log
+*.tmp
+*.swp
+__pycache__/
+*.pyc
+.env
+.DS_Store
+node_modules/
+dist/
+build/
