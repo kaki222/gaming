@@ -83,6 +83,11 @@ def main():
     hud_status = Text(text='', origin=(0, 0), position=(0, 0.15), scale=2, color=color.red)
 
     camera.position = (0, shared.PLAYER_HEIGHT, 0)
+    mouse.locked = True     # grabs input focus immediately on launch --
+                             # without this, GNOME (and most window
+                             # managers) won't route keyboard/mouse
+                             # events to the window until the user
+                             # manually clicks inside it first
     my_pos = [0.0, 0.0, 0.0]
     my_alive = [True]
     my_health = [shared.MAX_HEALTH]
